@@ -1,0 +1,14 @@
+.env
+venv/
+__pycache__/
+filetools.db
+audio_outputs/
+image_outputs/
+pdf_outputs/
+uploads/
+*.pyc
+.env_mongodb_backup
+database_mongodb_backup.py
+merged_test.pdf
+test.pdf
+test_output.txt
